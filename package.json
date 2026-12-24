@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "@playwright/test": "^1.47.0",
-    "axios": "^1.6.8",
+    "axios": "^1.22.0",
     "biome": "^0.3.3",
     "compare-versions": "^6.1.0",
     "debug": "^4.3.4",
