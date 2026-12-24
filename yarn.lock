@@ -5228,7 +5228,7 @@ __metadata:
     express-http-proxy: "npm:^2.0.0"
     express-ws: "npm:^5.0.2"
     github-url-to-object: "npm:^4.0.6"
-    ip-address: "npm:^9.0.5"
+    ip-address: "npm:^10.7.4"
     next: "npm:^13.5.6"
     nextron: "npm:^8.15.0"
     node-loader: "npm:^2.0.0"
@@ -5533,6 +5533,13 @@ __metadata:
     strip-ansi: "npm:^3.0.0"
     through: "npm:^2.3.6"
   checksum: 10c0/8a2aac5edb1b5281b0a4abd2a7a58ab96a42e3816a605635326fcd73ceb716b3ebf77a15ce5d7faa87da467e13b589768a60b33244360078ddc46db8eab8c0ab
+  languageName: node
+  linkType: hard
+
+"ip-address@npm:^10.7.4":
+  version: 10.7.4
+  resolution: "ip-address@npm:10.7.4"
+  checksum: 10c0/22401f5723acd96a8b261ff5b098857bee86a700f8f4f7e7afcf3645a5ddb74b961296577b03c53acbd3235c6424aab11087ff1da9dbce11a55e05af9dde5bbb
   languageName: node
   linkType: hard
 
